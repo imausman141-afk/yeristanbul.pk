@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience authentic Turkish food at Yer Istanbul Islamabad. From juicy kebabs to traditional desserts, enjoy a warm ambiance and unforgettable taste.">
+    <meta name="keywords" content="Yer Istanbul Islamabad, Turkish restaurant Islamabad, best Turkish food in Islamabad, halal Turkish food Islamabad, kebabs Islamabad, Turkish kebab restaurant, Istanbul cuisine Islamabad, Turkish desserts Islamabad">
+    <meta name="author" content="Yer Istanbul Islamabad">
+    <meta name="robots" content="index, follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yer Istanbul | Authentic Turkish Restaurant in Islamabad</title>
+    <meta name="description"
+        content="Experience authentic Turkish cuisine in Islamabad. Yer Istanbul offers traditional kebabs, pide, shawarma, and desserts in a warm cultural ambiance.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-red: #bb1e10;
+            --secondary-gold: #d4af37;
+            --accent-blue: #1e3a8a;
+            --warm-beige: #f5f1e6;
+            --dark-text: #1a1a1a;
+            --light-text: #f8f8f8;
+            --bg-light: #ffffff;
+            --bg-card-light: #fefefe;
+            --bg-dark: #121212;
+            --bg-card-dark: #1e1e1e;
+            --shadow-light: rgba(0, 0, 0, 0.08);
+            --shadow-dark: rgba(0, 0, 0, 0.3);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Raleway', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--dark-text);
+            line-height: 1.7;
+            overflow-x: hidden;
+            transition: var(--transition);
+        }
+
+        body.dark-mode {
+            background-color: var(--bg-dark);
+            color: var(--light-text);
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 5px 20px var(--shadow-light);
+            transition: var(--transition);
+        }
+
+        body.dark-mode header {
+            background-color: rgba(18, 18, 18, 0.95);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .logo-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--primary-red);
+            letter-spacing: 1px;
+        }
+
+        .logo-subtitle {
+            font-size: 0.8rem;
+            color: var(--accent-blue);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: -5px;
+        }
+
+        body.dark-mode .logo-subtitle {
+            color: var(--secondary-gold);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2.2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: inherit;
+            font-weight: 500;
+            font-size: 1.05rem;
+            position: relative;
+            padding: 0.5rem 0;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-red);
+        }
+
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(to right, var(--primary-red), var(--secondary-gold));
+            transition: width 0.4s ease;
+        }
+
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .theme-toggle {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.5rem;
+            color: var(--dark-text);
+            transition: var(--transition);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        body.dark-mode .theme-toggle {
+            color: var(--light-text);
+        }
+
+        .theme-toggle:hover {
+            color: var(--primary-red);
+            background-color: rgba(187, 30, 16, 0.1);
+            transform: rotate(30deg);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: inherit;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), url('https://mindtrip.ai/cdn-cgi/image/format=webp,w=720/https://images.mindtrip.ai/restaurants/26a3/ec65/ada5/5ba3/46ef/a4a9/9625/9ec5');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 0 1.5rem;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            animation: fadeInUp 1.2s ease-out 0.3s both;
+        }
+
+        .hero-title {
+            font-size: 4.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+            letter-spacing: 1px;
+        }
+
+        .hero-tagline {
+            font-size: 1.8rem;
+            margin-bottom: 2.5rem;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-block;
+            border: none;
+            font-size: 1.05rem;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-red), #d32f2f);
+            color: white;
+            box-shadow: 0 10px 20px rgba(187, 30, 16, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(187, 30, 16, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background-color: white;
+            color: var(--dark-text);
+            transform: translateY(-5px);
+        }
+
+        /* Section Styling */
+        section {
+            padding: 6rem 0;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 4rem;
+            position: relative;
+            color: var(--primary-red);
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary-red), var(--secondary-gold));
+        }
+
+        body.dark-mode .section-title {
+            color: var(--secondary-gold);
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--accent-blue);
+        }
+
+        .about-text p {
+            margin-bottom: 1.8rem;
+            font-size: 1.1rem;
+        }
+
+        .about-info {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 2.5rem;
+            flex-wrap: wrap;
+        }
+
+        .info-card {
+            background-color: var(--bg-card-light);
+            padding: 1.8rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px var(--shadow-light);
+            flex: 1;
+            min-width: 220px;
+            transition: var(--transition);
+            border-top: 4px solid var(--primary-red);
+        }
+
+        body.dark-mode .info-card {
+            background-color: var(--bg-card-dark);
+            box-shadow: 0 10px 25px var(--shadow-dark);
+        }
+
+        .info-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .info-card i {
+            font-size: 2.2rem;
+            color: var(--secondary-gold);
+            margin-bottom: 1.2rem;
+        }
+
+        .about-image {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+            position: relative;
+        }
+
+        .about-image:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, rgba(187, 30, 16, 0.1), rgba(212, 175, 55, 0.1));
+            z-index: 1;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.8s ease;
+        }
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .service-card {
+            background-color: var(--bg-card-light);
+            padding: 3rem 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 15px 35px var(--shadow-light);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        body.dark-mode .service-card {
+            background-color: var(--bg-card-dark);
+            box-shadow: 0 15px 35px var(--shadow-dark);
+        }
+
+        .service-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, var(--primary-red), var(--secondary-gold));
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-icon {
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(135deg, rgba(187, 30, 16, 0.1), rgba(212, 175, 55, 0.1));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.8rem;
+            font-size: 2.5rem;
+            color: var(--primary-red);
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-icon {
+            background: linear-gradient(135deg, var(--primary-red), var(--secondary-gold));
+            color: white;
+            transform: rotate(15deg) scale(1.1);
+        }
+
+        /* Menu Section */
+        .menu-container {
+            background-color: var(--warm-beige);
+            padding: 5rem 0;
+            border-radius: 25px;
+            margin: 2rem auto;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        body.dark-mode .menu-container {
+            background-color: #1a1a1a;
+        }
+
+        .menu-categories {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3.5rem;
+            flex-wrap: wrap;
+        }
+
+        .category-btn {
+            padding: 0.9rem 2rem;
+            background-color: transparent;
+            border: 2px solid var(--primary-red);
+            color: var(--primary-red);
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition);
+            font-size: 1rem;
+        }
+
+        .category-btn.active,
+        .category-btn:hover {
+            background-color: var(--primary-red);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(187, 30, 16, 0.2);
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .menu-item {
+            background-color: var(--bg-card-light);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px var(--shadow-light);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        body.dark-mode .menu-item {
+            background-color: var(--bg-card-dark);
+            box-shadow: 0 15px 30px var(--shadow-dark);
+        }
+
+        .menu-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .menu-item-img {
+            height: 220px;
+            width: 100%;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.6s ease;
+        }
+
+        .menu-item:hover .menu-item-img {
+            transform: scale(1.05);
+        }
+
+        .menu-item-content {
+            padding: 2rem;
+        }
+
+        .menu-item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .menu-item-name {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary-red);
+        }
+
+        .menu-item-price {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--secondary-gold);
+        }
+
+        .menu-item-desc {
+            color: inherit;
+            opacity: 0.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .menu-item-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: var(--secondary-gold);
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            z-index: 2;
+        }
+
+        /* Online Order Section */
+        .order-section {
+            text-align: center;
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1586190848861-99aa4a171e90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            border-radius: 25px;
+            padding: 6rem 2rem;
+            margin: 6rem auto;
+            max-width: 1100px;
+        }
+
+        .order-title {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .order-subtitle {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            opacity: 0.9;
+        }
+
+        .order-btn {
+            background: linear-gradient(135deg, var(--secondary-gold), #ffd700);
+            color: var(--dark-text);
+            font-size: 1.3rem;
+            padding: 1.3rem 4rem;
+            margin-top: 1.5rem;
+            box-shadow: 0 15px 35px rgba(212, 175, 55, 0.3);
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .order-btn:hover {
+            transform: scale(1.05) translateY(-5px);
+            box-shadow: 0 20px 40px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Gallery Section */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            height: 280px;
+            border-radius: 15px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-item:after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.7));
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .gallery-item:hover:after {
+            opacity: 1;
+        }
+
+        /* Contact Section */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+        }
+
+        .contact-info h3 {
+            font-size: 2.2rem;
+            margin-bottom: 1.8rem;
+            color: var(--accent-blue);
+        }
+
+        .contact-details {
+            margin-top: 2.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, rgba(187, 30, 16, 0.1), rgba(212, 175, 55, 0.1));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--primary-red);
+            margin-right: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .contact-text h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-red);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.2rem;
+            margin-top: 2.5rem;
+        }
+
+        .social-link {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(187, 30, 16, 0.1), rgba(212, 175, 55, 0.1));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-red);
+            font-size: 1.3rem;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background: linear-gradient(135deg, var(--primary-red), var(--secondary-gold));
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        .map-container {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px var(--shadow-light);
+            height: 450px;
+        }
+
+        body.dark-mode .map-container {
+            box-shadow: 0 20px 40px var(--shadow-dark);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--accent-blue);
+            color: white;
+            padding: 5rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        .footer-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: white;
+        }
+
+        .footer-tagline {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 300px;
+        }
+
+        .footer-links h4,
+        .footer-contact h4 {
+            font-size: 1.4rem;
+            margin-bottom: 1.8rem;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-links h4:after,
+        .footer-contact h4:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--secondary-gold);
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 1rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.85);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary-gold);
+            padding-left: 8px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.95);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+        }
+
+        .lightbox-content {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .lightbox img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 3rem;
+            cursor: pointer;
+            transition: var(--transition);
+            z-index: 2001;
+        }
+
+        .lightbox-close:hover {
+            color: var(--primary-red);
+            transform: rotate(90deg);
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 1100px) {
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+
+            .hero-title {
+                font-size: 3.8rem;
+            }
+
+            .hero-tagline {
+                font-size: 1.6rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                right: -100%;
+                flex-direction: column;
+                background-color: var(--bg-card-light);
+                width: 85%;
+                height: calc(100vh - 80px);
+                padding: 3rem 2rem;
+                transition: right 0.5s ease;
+                box-shadow: -10px 0 30px rgba(0, 0, 0, 0.1);
+                z-index: 999;
+            }
+
+            body.dark-mode .nav-links {
+                background-color: var(--bg-card-dark);
+            }
+
+            .nav-links.active {
+                right: 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero-title {
+                font-size: 3rem;
+            }
+
+            .hero-tagline {
+                font-size: 1.4rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .order-title {
+                font-size: 2.8rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 280px;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-tagline {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2.2rem;
+            }
+
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <div>
+                        <div class="logo-text">Yer Istanbul</div>
+                        <div class="logo-subtitle">Authentic Turkish Cuisine</div>
+                    </div>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-right">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Yer Istanbul</h1>
+            <p class="hero-tagline">Authentic Taste of Turkey in Islamabad</p>
+            <div class="cta-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#order" class="btn btn-secondary">Order Online</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about fade-in" id="about">
+        <div class="container">
+            <h2 class="section-title">About Yer Istanbul</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Experience the Flavors of Istanbul</h3>
+                    <p>Yer Istanbul brings the authentic taste of Turkish cuisine to the heart of Islamabad. Our recipes
+                        are inspired by generations of Turkish culinary tradition, using carefully selected spices and
+                        cooking techniques that have been perfected over centuries.</p>
+                    <p>From succulent kebabs grilled over charcoal to freshly baked pide and mouthwatering desserts,
+                        every dish at Yer Istanbul tells a story of Turkish culture and hospitality.</p>
+                    <div class="about-info">
+                        <div class="info-card">
+                            <i class="fas fa-clock"></i>
+                            <h4>Business Hours</h4>
+                            <p>Open Now · Closes at 11:30 PM</p>
+                            <p>Daily: 12:00 PM - 11:30 PM</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>Prime Location</h4>
+                            <p>F-8/4, Islamabad</p>
+                            <p>Easy access with ample parking</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://i.pinimg.com/736x/38/14/68/38146812df6a5dc7100795a0ba595549.jpg"
+                        alt="Yer Istanbul Restaurant Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services fade-in" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Dine-in</h3>
+                    <p>Experience our warm Turkish ambiance with traditional decor and attentive service in our
+                        beautifully designed restaurant.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <h3>Takeout</h3>
+                    <p>Order your favorite Turkish dishes to enjoy at home. Perfect for family gatherings or a cozy
+                        night in.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Delivery</h3>
+                    <p>Get authentic Turkish flavors delivered straight to your door. Available through our delivery
+                        partners.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu fade-in" id="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <p
+                style="text-align: center; margin-bottom: 3rem; font-size: 1.2rem; max-width: 700px; margin-left: auto; margin-right: auto;">
+                Explore our authentic Turkish dishes, each prepared with traditional recipes and the finest ingredients.
+            </p>
+
+            <div class="menu-container">
+                <div class="container">
+                    <div class="menu-categories">
+                        <button class="category-btn active" data-category="all">All Items</button>
+                        <button class="category-btn" data-category="kebabs">Kebabs</button>
+                        <button class="category-btn" data-category="pide">Pide & Lahmacun</button>
+                        <button class="category-btn" data-category="shawarma">Shawarma</button>
+                        <button class="category-btn" data-category="desserts">Desserts</button>
+                        <button class="category-btn" data-category="drinks">Drinks</button>
+                    </div>
+                    <div class="menu-grid" id="menuGrid">
+                        <!-- Menu items will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="http://bit.ly/YerIstanbul" target="_blank" class="btn btn-primary"
+                    style="font-size: 1.1rem; padding: 1rem 2.5rem;">
+                    <i class="fas fa-external-link-alt"></i> View Full Menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Order Section -->
+    <section class="order-section fade-in" id="order">
+        <div class="container">
+            <h2 class="order-title">Order Turkish Delights Online</h2>
+            <p class="order-subtitle">Enjoy our authentic Turkish cuisine from the comfort of your home. Place your
+                order online for pickup or delivery.</p>
+            <a href="https://www.foodpanda.pk" target="_blank" class="btn order-btn">
+                <i class="fas fa-shopping-cart"></i> Order Now on foodpanda
+            </a>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery fade-in" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <p
+                style="text-align: center; margin-bottom: 3rem; font-size: 1.2rem; max-width: 700px; margin-left: auto; margin-right: auto;">
+                A glimpse of our authentic Turkish dishes, warm ambiance, and cultural dining experience.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://www.anediblemosaic.com/wp-content/uploads//2022/09/ground-lamb-kebabs-featured-image-1.jpg"
+                        alt="Turkish Kebabs">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://silkroadrecipes.com/wp-content/uploads/2024/02/Pide-Turkish-Flatbread-Pizza-square.jpg"
+                        alt="Turkish Pide">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Baklava%281%29.png"
+                        alt="Baklava Dessert">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://mindtrip.ai/cdn-cgi/image/format=webp,w=720/https://images.mindtrip.ai/restaurants/79ef/45e3/8767/2b14/202f/b93a/17ac/d876"
+                        alt="Restaurant Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact fade-in" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact & Location</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Visit Our Restaurant</h3>
+                    <p>We're conveniently located in F-8/4, Islamabad, offering a warm and welcoming atmosphere that
+                        transports you to the heart of Istanbul.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Address</h4>
+                                <p>Street 48, F-8/4, Islamabad, 44220, Pakistan</p>
+                                <p>Location code: P25W+J8 Islamabad, Pakistan</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <p>+92 51 8480473</p>
+                                <p>For reservations and inquiries</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Opening Hours</h4>
+                                <p>Daily: 12:00 PM - 11:30 PM</p>
+                                <p>Last order at 11:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-tripadvisor"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3320.883685727348!2d73.04576747535571!3d33.658970437487674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38df949d1e8d64c9%3A0x7228733fe4dceb9d!2sF-8%2C%20Islamabad%2C%20Islamabad%20Capital%20Territory%2C%20Pakistan!5e0!3m2!1sen!2s!4v1688623781231!5m2!1sen!2s"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="fade-in">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Yer Istanbul</div>
+                    <p class="footer-tagline">Bringing the authentic taste of Turkish cuisine to Islamabad since 2010.
+                        Experience the warmth of Turkish hospitality with every visit.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> Street 48, F-8/4, Islamabad</p>
+                    <p><i class="fas fa-phone" style="margin-right: 10px;"></i> +92 51 8480473</p>
+                    <p><i class="fas fa-clock" style="margin-right: 10px;"></i> Daily: 12:00 PM - 11:30 PM</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Yer Istanbul. All rights reserved. | Authentic Turkish Restaurant in Islamabad</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // DOM Elements
+        const themeToggle = document.getElementById('themeToggle');
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImage = document.getElementById('lightboxImage');
+        const lightboxClose = document.getElementById('lightboxClose');
+        const menuGrid = document.getElementById('menuGrid');
+        const categoryBtns = document.querySelectorAll('.category-btn');
+
+        // Menu Data - Turkish Cuisine
+        const menuItems = [
+            { name: 'Adana Kebab', price: 'Rs 1200', category: 'kebabs', desc: 'Spicy minced lamb kebab grilled on skewers, served with rice and salad.', img: 'https://istanbulgrillorlando.com/wp-content/uploads/2025/08/istockphoto-1977423973-612x612-1.webp' },
+            { name: 'Urfa Kebab', price: 'Rs 1150', category: 'kebabs', desc: 'Mildly spiced minced lamb kebab with herbs and spices.', img: 'https://turkishfoodie.com/wp-content/uploads/2019/06/Urfa-Kebab.jpg' },
+            { name: 'Chicken Shish Kebab', price: 'Rs 1050', category: 'kebabs', desc: 'Marinated chicken cubes grilled to perfection with vegetables.', img: 'https://www.castironketo.net/wp-content/uploads/2023/06/turkish-chicken-shish-kebab-featured-image-500x375.jpg' },
+            { name: 'Lahmacun', price: 'Rs 650', category: 'pide', desc: 'Turkish pizza with thin crust topped with minced meat and herbs.', img: 'https://www.gulluoglukubban.com/templates/restaurant/upload/images/products/767x639/_0003s_0004_lahmacun.jpg' },
+            { name: 'Pide with Cheese', price: 'Rs 750', category: 'pide', desc: 'Boat-shaped flatbread filled with cheese and herbs.', img: 'https://everylittlecrumb.com/wp-content/uploads/turkishpide2-scaled.jpg' },
+            { name: 'Mixed Pide', price: 'Rs 950', category: 'pide', desc: 'Pide topped with minced meat, cheese, vegetables, and herbs.', img: 'https://media-cdn.tripadvisor.com/media/photo-s/17/7f/da/d0/mixed-pide.jpg' },
+            { name: 'Chicken Shawarma', price: 'Rs 550', category: 'shawarma', desc: 'Marinated chicken cooked on a rotating spit, served in flatbread.', img: 'https://foxeslovelemons.com/wp-content/uploads/2023/06/Chicken-Shawarma-8.jpg' },
+            { name: 'Beef Shawarma', price: 'Rs 650', category: 'shawarma', desc: 'Seasoned beef slices with garlic sauce and fresh vegetables.', img: 'https://www.thespicehouse.com/cdn/shop/articles/Beef_and_Lamb_Shawarma_720x.jpg?v=1606512358' },
+            { name: 'Baklava', price: 'Rs 450', category: 'desserts', desc: 'Layers of filo pastry filled with chopped nuts and sweet syrup.', img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX3zqPi9AHf9IqCMH3PnVb3ZRcy_0hQGYNAg&s' },
+            { name: 'Kunefe', price: 'Rs 550', category: 'desserts', desc: 'Shredded pastry with cheese, baked and soaked in sweet syrup.', img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRTNby_4iZShxPLOW3Ox75HJzZDRI5zUn0gA&s' },
+            { name: 'Turkish Tea', price: 'Rs 200', category: 'drinks', desc: 'Traditional strong black tea served in tulip-shaped glasses.', img: 'https://www.iroamly.com/images/turkey-tea.webp' },
+            { name: 'Ayran', price: 'Rs 180', category: 'drinks', desc: 'Traditional yogurt-based drink, refreshing and healthy.', img: 'https://www.giverecipe.com/wp-content/uploads/2018/03/Turkish-Yogurt-Drink-Ayran-Featured-3.jpg' },
+            { name: 'Turkish Coffee', price: 'Rs 250', category: 'drinks', desc: 'Strong, unfiltered coffee prepared in a special pot.', img: 'https://aish.com/wp-content/uploads/2024/06/Turkish-Coffee-with-Cardamom-1240_x_698.jpg' },
+            { name: 'Mixed Grill Platter', price: 'Rs 2200', category: 'kebabs', desc: 'Assortment of Adana, Urfa, and Chicken kebabs for 2-3 persons.', img: 'https://thumbs.dreamstime.com/b/mix-grill-platter-chicken-tikka-beef-kabab-mix-grill-platter-chicken-tikka-beef-kabab-mutton-kebab-seekh-kabab-lamb-356199885.jpg' },
+            { name: 'Iskender Kebab', price: 'Rs 1350', category: 'kebabs', desc: 'Döner kebab served on pide bread with tomato sauce and yogurt.', img: 'https://www.hungrypaprikas.com/wp-content/uploads/2024/08/Iskender-Kebab-13.jpg' },
+            { name: 'Turkish Delight', price: 'Rs 350', category: 'desserts', desc: 'Traditional confectionery with starch and sugar, flavored with rosewater.', img: 'https://silkroadrecipes.com/wp-content/uploads/2021/09/Traditional-Turkish-Delight-Lokum-square.jpg' },
+        ];
+
+        // Initialize Theme
+        function initTheme() {
+            const savedTheme = localStorage.getItem('yerIstanbulTheme') || 'light';
+            if (savedTheme === 'dark') {
+                document.body.classList.add('dark-mode');
+                themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+            } else {
+                themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+            }
+        }
+
+        // Toggle Theme
+        function toggleTheme() {
+            document.body.classList.toggle('dark-mode');
+
+            if (document.body.classList.contains('dark-mode')) {
+                localStorage.setItem('yerIstanbulTheme', 'dark');
+                themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+            } else {
+                localStorage.setItem('yerIstanbulTheme', 'light');
+                themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+            }
+        }
+
+        // Toggle Mobile Menu
+        function toggleMobileMenu() {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active')
+                ? '<i class="fas fa-times"></i>'
+                : '<i class="fas fa-bars"></i>';
+        }
+
+        // Initialize Menu
+        function initMenu() {
+            menuGrid.innerHTML = '';
+
+            menuItems.forEach(item => {
+                const menuItem = document.createElement('div');
+                menuItem.className = `menu-item ${item.category}`;
+                menuItem.innerHTML = `
+                    <div class="menu-item-badge">${item.category.charAt(0).toUpperCase() + item.category.slice(1)}</div>
+                    <div class="menu-item-img" style="background-image: url('${item.img}')"></div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">${item.name}</h3>
+                            <span class="menu-item-price">${item.price}</span>
+                        </div>
+                        <p class="menu-item-desc">${item.desc}</p>
+                    </div>
+                `;
+                menuGrid.appendChild(menuItem);
+            });
+        }
+
+        // Filter Menu by Category
+        function filterMenu(category) {
+            const menuItems = document.querySelectorAll('.menu-item');
+
+            menuItems.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'translateY(0)';
+                    }, 10);
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'translateY(20px)';
+                    setTimeout(() => {
+                        item.style.display = 'none';
+                    }, 300);
+                }
+            });
+
+            // Update active button
+            categoryBtns.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('data-category') === category) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+
+        // Initialize Lightbox
+        function initLightbox() {
+            const galleryItems = document.querySelectorAll('.gallery-item img');
+
+            galleryItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    lightboxImage.src = item.src;
+                    lightbox.style.display = 'flex';
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+
+            lightboxClose.addEventListener('click', () => {
+                lightbox.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) {
+                    lightbox.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }
+            });
+        }
+
+        // Initialize Scroll Animations
+        function initScrollAnimations() {
+            const fadeElements = document.querySelectorAll('.fade-in');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            });
+
+            fadeElements.forEach(element => {
+                observer.observe(element);
+            });
+        }
+
+        // Smooth Scrolling for Anchor Links
+        function initSmoothScrolling() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        // Close mobile menu if open
+                        navLinks.classList.remove('active');
+                        mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 100,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        }
+
+        // Initialize Event Listeners
+        function initEventListeners() {
+            themeToggle.addEventListener('click', toggleTheme);
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const category = btn.getAttribute('data-category');
+                    filterMenu(category);
+                });
+            });
+
+            // Close mobile menu when clicking outside
+            document.addEventListener('click', (e) => {
+                if (!navLinks.contains(e.target) && !mobileMenuBtn.contains(e.target) && navLinks.classList.contains('active')) {
+                    toggleMobileMenu();
+                }
+            });
+        }
+
+        // Initialize the website
+        document.addEventListener('DOMContentLoaded', () => {
+            initTheme();
+            initMenu();
+            initLightbox();
+            initScrollAnimations();
+            initSmoothScrolling();
+            initEventListeners();
+
+            // Set initial active menu category
+            filterMenu('all');
+
+            // Add animation to logo on load
+            setTimeout(() => {
+                document.querySelector('.logo-text').style.opacity = '1';
+                document.querySelector('.logo-subtitle').style.opacity = '1';
+            }, 300);
+        });
+    </script>
+</body>
+
+</html>
